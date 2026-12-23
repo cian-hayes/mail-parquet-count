@@ -1,0 +1,1 @@
+Queries a SQLite index of archived email header Parquet shards and writes a deterministically sorted CSV of mailbox names and row totals.
